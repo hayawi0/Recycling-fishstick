@@ -1,9 +1,9 @@
 # Recycling-fishstick
 Setup Guide
 1. PC Server Setup
- * Save the Python processing script as server.py.
+ * Save the Python processing script as waste_sorting_server.py.
  * Run the server:
-   python server.py
+   python waste_sorting_server.py
 
  * check your PC's local IPv4 address (run ipconfig on Windows or ifconfig on Mac/Linux).
 2. ESP32-CAM Setup

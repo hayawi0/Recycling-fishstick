@@ -25,4 +25,8 @@ Testing Guide
  * change function's actions according to variable chages (1,2,3,0)
 
  * Test the PC server first: You can test the Flask endpoint without the camera by using an HTTP testing tool (like Postman or curl) to send a test image file to http://<YOUR_PC_IP>:5000/classify.
- * تحياتي
+
+ * ensure you download required libraries using
+   ```pip install flask opencv-python numpy```
+
+   تحياتي

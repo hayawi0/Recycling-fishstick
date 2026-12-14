@@ -63,6 +63,8 @@ def classify_image():
             cv2.IMREAD_COLOR
         )
 
+        cv2.imwrite("debug_latest.jpg", frame)
+
         if frame is None:
             return "0", 400
 
@@ -83,10 +85,10 @@ def classify_image():
 
         # ================= RED DETECTION =================
 
-        lower_red1 = np.array([0, 120, 70])
+        lower_red1 = np.array([0, 90, 60])
         upper_red1 = np.array([10, 255, 255])
 
-        lower_red2 = np.array([170, 120, 70])
+        lower_red2 = np.array([170, 90, 60])
         upper_red2 = np.array([180, 255, 255])
 
         mask_red = (
@@ -97,8 +99,8 @@ def classify_image():
 
         # ================= WHITE DETECTION =================
 
-        lower_white = np.array([0, 0, 200])
-        upper_white = np.array([180, 40, 255])
+        lower_white = np.array([0, 0, 0])
+        upper_white = np.array([180, 255, 30])
 
         mask_white = cv2.inRange(
             hsv,
@@ -108,8 +110,8 @@ def classify_image():
 
         # ================= BLUE DETECTION =================
 
-        lower_blue = np.array([100, 150, 50])
-        upper_blue = np.array([140, 255, 255])
+        lower_blue = np.array([95, 90, 50])
+        upper_blue = np.array([135, 255, 255])
 
         mask_blue = cv2.inRange(
             hsv,
